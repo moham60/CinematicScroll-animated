@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CinematicScroll is a premium scroll-animated marketing technology site built with cinematic video, smooth motion, SEO-ready copy, and static hosting in mind.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CinematicScroll - Cinematic Marketing Technology">
+  <meta property="og:description" content="Hollywood-grade storytelling, performance creative, and data intelligence in one immersive scroll experience.">
+  <meta property="og:image" content="assets/images/hero-poster.jpg">
+  <meta property="og:url" content="https://cinematicscroll.example.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CinematicScroll - Cinematic Marketing Technology">
+  <meta name="twitter:description" content="An immersive static website powered by Vanilla JS, GSAP, ScrollTrigger, Lenis, and lazy video.">
+  <meta name="twitter:image" content="assets/images/hero-poster.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-poster.jpg">
+  <link rel="preload" as="video" href="assets/videos/hero.mp4" type="video/mp4">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CinematicScroll",
+      "url": "https://cinematicscroll.example.com",
+      "telephone": "+1-555-012-3456",
+      "email": "hello@cinematicscroll.example.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Cinema Boulevard",
+        "addressLocality": "Los Angeles",
+        "addressRegion": "CA",
+        "postalCode": "90028",
+        "addressCountry": "US"
+      }
+    }
+  </script>
+  <title>CinematicScroll - Cinematic Marketing Technology</title>
+</head>
+<body>
+  <noscript>
+    <div class="noscript">This site works best with JavaScript enabled. All core content remains available below.</div>
+  </noscript>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#hero" aria-label="CinematicScroll home">
+      <span class="brand-mark" aria-hidden="true">CS</span>
+      <span>CinematicScroll</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#strategy">Strategy</a>
+      <a href="#production">Production</a>
+      <a href="#platform">Platform</a>
+      <a href="#impact">Impact</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <a class="nav-cta" href="tel:+15550123456">Call +1 555 012 3456</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero scene" id="hero" aria-labelledby="hero-title">
+      <div class="media-layer">
+        <video class="scene-video is-priority" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-poster.jpg">
+          <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+        <img class="motion-fallback" src="assets/images/hero-poster.jpg" alt="">
+      </div>
+      <div id="hero-particles" class="particles" aria-hidden="true"></div>
+      <div id="hero-cursor" class="hero-cursor" aria-hidden="true"></div>
+      <div class="scene-overlay"></div>
+      <div class="hero-content reveal-group">
+        <p class="eyebrow reveal-line">California Marketing Technology</p>
+        <h1 id="hero-title" class="reveal-line">Cinematic marketing that turns attention into revenue.</h1>
+        <p class="hero-copy reveal-line">We blend premium film craft, performance strategy, and audience intelligence to build brand moments that feel unforgettable and measure beautifully.</p>
+        <div class="actions reveal-line">
+          <a class="button primary" href="#strategy">Start the Story</a>
+          <a class="button secondary" href="tel:+15550123456">Schedule a Call</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#strategy" aria-label="Scroll to strategy"></a>
+    </section>
+
+    <section class="scene content-scene align-left" id="strategy" aria-labelledby="strategy-title" data-video="assets/videos/13364259_1920_1080_30fps.mp4" data-video-mobile="" data-poster="assets/images/conny-schneider-xuTJZ7uD7PI-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/conny-schneider-xuTJZ7uD7PI-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/conny-schneider-xuTJZ7uD7PI-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <article class="scene-copy reveal-group">
+        <p class="eyebrow reveal-line">01 / Creative Intelligence</p>
+        <h2 id="strategy-title" class="reveal-line">Data-driven concepts before the first frame is shot.</h2>
+        <p class="reveal-line">Audience signals, competitive patterns, and platform behavior shape every script, shot list, and edit path so the creative starts with a sharper chance of winning.</p>
+        <div class="mini-stats reveal-line">
+          <div><strong data-counter="247" data-suffix="+">0</strong><span>Campaigns</span></div>
+          <div><strong data-counter="3.2" data-decimals="1" data-suffix="x">0</strong><span>ROAS lift</span></div>
+          <div><strong data-counter="89" data-suffix="%">0</strong><span>Retention</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="scene content-scene align-right pinned" id="production" aria-labelledby="production-title" data-video="assets/videos/14209120-uhd_3840_2160_30fps.mp4" data-video-mobile="" data-poster="assets/images/fabio-oyXis2kALVg-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/fabio-oyXis2kALVg-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/fabio-oyXis2kALVg-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <article class="scene-copy reveal-group">
+        <p class="eyebrow reveal-line">02 / Full-Funnel Production</p>
+        <h2 id="production-title" class="reveal-line">One studio for brand films, launch assets, and performance creative.</h2>
+        <p class="reveal-line">Directors, editors, designers, and growth strategists work from the same brief, keeping cinematic quality and conversion goals in sync.</p>
+        <ul class="feature-list reveal-line">
+          <li>Brand films and commercials</li>
+          <li>Paid social variants and cutdowns</li>
+          <li>Motion, sound, and finishing</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="scene content-scene align-left" id="platform" aria-labelledby="platform-title" data-video="assets/videos/16323395_3840_2160_25fps.mp4" data-video-mobile="" data-poster="assets/images/steve-a-johnson-_0iV9LmPDn0-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/steve-a-johnson-_0iV9LmPDn0-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/steve-a-johnson-_0iV9LmPDn0-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <article class="scene-copy reveal-group">
+        <p class="eyebrow reveal-line">03 / Intelligence Platform</p>
+        <h2 id="platform-title" class="reveal-line">A live view of what your creative is doing in market.</h2>
+        <p class="reveal-line">Track audience response, creative fatigue, market movement, and frame-level performance from a dashboard built for faster decisions.</p>
+        <div class="tile-grid">
+          <span class="reveal-line">Creative analytics</span>
+          <span class="reveal-line">Audience signals</span>
+          <span class="reveal-line">Competitive tracking</span>
+          <span class="reveal-line">Predictive modeling</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="scene stats-scene pinned" id="impact" aria-labelledby="impact-title" data-video="assets/videos/15377744_1920_1080_24fps.mp4" data-video-mobile="" data-poster="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <div class="section-inner reveal-group">
+        <p class="eyebrow reveal-line">04 / Measurable Impact</p>
+        <h2 id="impact-title" class="reveal-line">Built to make the scroll worth something.</h2>
+        <p class="section-lede reveal-line">Every cinematic moment is connected to a business outcome: awareness, conversion, retention, or revenue.</p>
+        <div class="stats-grid reveal-line">
+          <div><strong data-counter="1200" data-suffix="+">0</strong><span>Impressions delivered</span></div>
+          <div><strong data-counter="450" data-suffix="+">0</strong><span>Creative assets</span></div>
+          <div><strong data-counter="340" data-suffix="%">0</strong><span>Conversion lift</span></div>
+          <div><strong data-counter="28" data-suffix="+">0</strong><span>Enterprise clients</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene content-scene align-right" id="global" aria-labelledby="global-title" data-video="assets/videos/19419586-hd_1920_1080_30fps.mp4" data-video-mobile="" data-poster="assets/images/umberto-jXd2FSvcRr8-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/umberto-jXd2FSvcRr8-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/umberto-jXd2FSvcRr8-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <article class="scene-copy reveal-group">
+        <p class="eyebrow reveal-line">05 / Global Team</p>
+        <h2 id="global-title" class="reveal-line">Cultural nuance, local insight, global production standards.</h2>
+        <p class="reveal-line">Teams in Los Angeles, New York, London, Singapore, Toronto, and Sydney bring authentic context to every market.</p>
+        <div class="location-row reveal-line">
+          <span>Los Angeles</span><span>New York</span><span>London</span><span>Singapore</span><span>Toronto</span><span>Sydney</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="scene final-cta" id="contact" aria-labelledby="contact-title" data-video="assets/videos/19419586-hd_1920_1080_30fps.mp4" data-video-mobile="" data-poster="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg">
+      <div class="media-layer">
+        <video class="scene-video lazy-video" muted loop playsinline preload="none" poster="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg"></video>
+        <img class="motion-fallback" src="assets/images/vasilis-chatzopoulos-JcUQoTOeW3s-unsplash.jpg" alt="">
+      </div>
+      <div class="scene-overlay"></div>
+      <div class="section-inner reveal-group">
+        <p class="eyebrow reveal-line">Ready to Begin</p>
+        <h2 id="contact-title" class="reveal-line">Let's create a cinematic launch your audience remembers.</h2>
+        <p class="section-lede reveal-line">Bring the assets, objectives, and palette. We will turn them into a fast, responsive, scroll-led experience ready for static hosting.</p>
+        <div class="actions reveal-line">
+          <a class="button primary" href="tel:+15550123456">Call Us Direct</a>
+          <a class="button secondary" href="mailto:hello@cinematicscroll.example.com">Email the Studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="#hero" aria-label="CinematicScroll home"><span class="brand-mark" aria-hidden="true">CS</span><span>CinematicScroll</span></a>
+      <p>Premium cinematic marketing technology for brands that need attention to become action.</p>
+    </div>
+    <address>
+      123 Cinema Boulevard, Los Angeles, CA 90028<br>
+      <a href="tel:+15550123456">+1 (555) 012-3456</a><br>
+      <a href="mailto:hello@cinematicscroll.example.com">hello@cinematicscroll.example.com</a>
+    </address>
+    <nav aria-label="Footer navigation">
+      <a href="#strategy">Strategy</a>
+      <a href="#production">Production</a>
+      <a href="#platform">Platform</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="particles.js-master/particles.min.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/video-manager.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
